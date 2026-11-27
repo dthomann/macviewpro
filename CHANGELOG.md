@@ -2,6 +2,11 @@
 
 All notable user-facing changes are listed here. Dates are release dates (local).
 
+## [1.1.2] — 2026-11-27
+
+### Added
+
+- Esc closes the window when you aren't in fullscreen — same as ⌘W and the red close button, including the Save As… / Don't Save / Cancel prompt when there are unsaved edits. In fullscreen, Esc still leaves fullscreen first. If Preferences has "Quit when the last window is closed" turned on, Esc on the last window quits the app
 ## [1.1.1] — 2026-09-29
 
 ### Added
